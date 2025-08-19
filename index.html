@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Download Our App</title>
+  <script>
+    window.onload = function () {
+      var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+
+      if (/android/i.test(userAgent)) {
+        // Redirect to Play Store
+        window.location.href = "https://play.google.com/store/apps/details?id=com.example.app";
+      } else if (/iPhone|iPad|iPod/i.test(userAgent)) {
+        // Redirect to App Store
+        window.location.href = "https://apps.apple.com/app/id123456789";
+      } else {
+        // Fallback for desktop
+        window.location.href = "https://yourwebsite.com";
+      }
+    };
+  </script>
+</head>
+<body>
+  <p>Redirecting you to the app store...</p>
+</body>
+</html>
